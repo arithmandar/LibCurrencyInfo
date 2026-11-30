@@ -57,6 +57,7 @@ if (isRetail) then
 		[264] = { enUS="Midnight",deDE="Midnight",esES="Midnight",esMX="Midnight",frFR="Midnight",itIT="Midnight",koKR="한밤",ptBR="Midnight",ruRU="Midnight",zhTW="至暗之夜",zhCN="至暗之夜", },
 		[265] = { enUS="Season 3",deDE="Saison 3",esES="Temporada 3",esMX="Temporada 3",frFR="Saison 3",itIT="Stagione 3",koKR="3 시즌",ptBR="Série 3",ruRU="3-й сезон",zhTW="第3季",zhCN="第3赛季" },
 		[266] = { enUS="Timerunning",deDE="Zeitläufer",esES="Asalto temporal",esMX="Cronotravesía",frFR="Cours du temps",itIT="Corse nel Tempo",koKR="시간질주",ptBR="Trilha Temporal",ruRU="Путешествия во времени",zhTW="時光奔走",zhCN="时空奔行", },
+		[267] = { enUS="Talebound",deDE="Ruf der Legenden",esES="Historias de leyenda",esMX="Relatos",frFR="Les entrelacs de l’histoire",itIT="Racconti del Terrore",koKR="모험담",ptBR="Rumo às Lendas",ruRU="Отзвуки мифов",zhCN="奇闻之境",zhTW="魔咒奇譚", },
 		[268] = { enUS="Season 1",deDE="Saison 1",esES="Temporada 1",esMX="Temporada 1",frFR="Saison 1",itIT="Stagione 1",koKR="1 시즌",ptBR="Série 1",ruRU="1-й сезон",zhTW="第1季",zhCN="第1赛季", },
 		[277] = { enUS="Season 2",deDE="Saison 2",esES="Temporada 2",esMX="Temporada 2",frFR="Saison 2",itIT="Stagione 2",koKR="2 시즌",ptBR="Série 2",ruRU="2-й сезон",zhTW="第2賽季",zhCN="第2赛季", },
 		[278] = { enUS="Sites Score UI (Hidden)",deDE="Stättenwertungs-UI (Versteckt)",esES="IU de puntuación de lugares (oculta)",esMX="Interfaz de puntaje de sitios (oculto)",frFR="Interface de score de site (cachée)",itIT="Interfaccia Punteggio Siti (Nascosta)",koKR="지점 점수 사용자 인터페이스 (숨겨짐)",ptBR="IU de pontuação do local (oculto)",ruRU="Интерфейс счета ритуалов (скрыто)",zhTW="地點分數介面（隱藏）",zhCN="场地得分界面（隐藏）", hide=true, },
@@ -1587,6 +1588,14 @@ if (isRetail) then
 			3251, -- Felforged Bronze
 			3293, -- Epoch Memento
 		},
+		[267] = { -- Talebound
+			3320, -- Outfitter Supplies
+			3325, -- Ducats
+			3327, -- Tales of Valor
+			3332, -- Alkahest
+			3361, -- Bound Silver
+			3362, -- Lost Relic
+		},
 		[268] = { -- Season 1
 	--		3543, -- Test Myth Dawncrest
 		},
@@ -3056,6 +3065,10 @@ if (isRetail) then
 		[3317] = { id=3317, category=142 }, -- Renown - Season 1 Delves, Hidden
 		[3318] = { id=3318, category=142 }, -- Delver's Journey, Hidden
 		[3319] = { id=3319, category=284 }, -- Twilight's Blade Insignia, Features
+		[3320] = { id=3320, category=267 }, -- Outfitter Supplies, Talebound
+		[3325] = { id=3325, category=267 }, -- Ducats, Talebound
+		[3327] = { id=3327, category=267 }, -- Tales of Valor, Talebound
+		[3332] = { id=3332, category=267 }, -- Alkahest, Talebound
 		[3341] = { id=3341, category=142 }, -- Veteran Dawncrest, Hidden
 		[3342] = { id=3342, category=142 }, -- Veteran Dawncrest, Hidden
 		[3343] = { id=3343, category=142 }, -- Champion Dawncrest, Hidden
@@ -3071,6 +3084,8 @@ if (isRetail) then
 		[3355] = { id=3355, category=142 }, -- Renown - The Amani Tribe, Hidden
 		[3356] = { id=3356, category=281 }, -- Untainted Mana-Crystals, Delves
 		[3360] = { id=3360, category=142, hide=true }, -- [DNT] 11.1.5 Midseason - Turbo-Boost Quest Turn-In Tracker, Hidden
+		[3361] = { id=3361, category=267 }, -- Bound Silver, Talebound
+		[3362] = { id=3362, category=267 }, -- Lost Relic, Talebound
 		[3363] = { id=3363, category=1 }, -- Community Coupons, Miscellaneous
 		[3364] = { id=3364, category=142, hide=true }, -- [DNT] 11.2.5 Midseason - Turbo-Boost Quest Turn-In Tracker, Hidden
 		[3365] = { id=3365, category=142 }, -- Silvermoon Court, Hidden

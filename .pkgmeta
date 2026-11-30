@@ -1,8 +1,8 @@
 package-as: LibCurrencyInfo
 
 manual-changelog:
-    filename: Docs/Revisions.txt
-    markup-type: plain
+    filename: Docs/Revisions.md
+    markup-type: markdown
 
 enable-nolib-creation: yes
 
